@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jéssica Santos Estética Avançada
+</title>
+  <style>
+    :root {
+      --bg-color: #1e1e2e;
+      --card-bg: #252536;
+      --text-color: #cdd6f4;
+      --folder-color: #89b4fa;
+      --file-color: #a6e3a1;
+      --line-color: #45475a;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 2rem;
+      margin: 0;
+    }
+
+    .tree-container {
+      background-color: var(--card-bg);
+      border-radius: 8px;
+      padding: 1.5rem 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--folder-color);
+      border-bottom: 1px solid var(--line-color);
+      padding-bottom: 0.5rem;
+    }
+
+    ul.tree {
+      list-style: none;
+      padding-left: 1rem;
+      margin: 0;
+    }
+
+    ul.tree ul {
+      list-style: none;
+      padding-left: 1.5rem;
+      border-left: 1px dashed var(--line-color);
+      margin-left: 0.5rem;
+    }
+
+    li {
+      position: relative;
+      margin: 0.3rem 0;
+      line-height: 1.4;
+    }
+
+    .folder {
+      font-weight: bold;
+      color: var(--folder-color);
+    }
+
+    .folder::before {
+      content: "📁 ";
+    }
+
+    .file {
+      color: var(--file-color);
+    }
+
+    .file::before {
+      content: "📄 ";
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tree-container">
+    <h2>Estrutura de Arquivos — lib/</h2>
+    <ul class="tree">
+      <li><span class="folder">lib/</span>
+        <ul>
+          <li><span class="file">main.dart</span></li>
+          <li><span class="file">app.dart</span></li>
+          
+          <li><span class="folder">core/</span>
+            <ul>
+              <li><span class="folder">constants/</span></li>
+              <li><span class="folder">theme/</span></li>
+              <li><span class="folder">routes/</span></li>
+              <li><span class="folder">utils/</span></li>
+            </ul>
+          </li>
+
+          <li><span class="folder">models/</span>
+            <ul>
+              <li><span class="file">cliente.dart</span></li>
+              <li><span class="file">agendamento.dart</span></li>
+              <li><span class="file">produto.dart</span></li>
+              <li><span class="file">procedimento.dart</span></li>
+              <li><span class="file">prontuario.dart</span></li>
+              <li><span class="file">usuario.dart</span></li>
+            </ul>
+          </li>
+
+          <li><span class="folder">services/</span>
+            <ul>
+              <li><span class="file">auth_service.dart</span></li>
+              <li><span class="file">cliente_service.dart</span></li>
+              <li><span class="file">agenda_service.dart</span></li>
+              <li><span class="file">estoque_service.dart</span></li>
+              <li><span class="file">financeiro_service.dart</span></li>
+              <li><span class="file">firebase_service.dart</span></li>
+            </ul>
+          </li>
+
+          <li><span class="folder">database/</span>
+            <ul>
+              <li><span class="file">app_database.dart</span></li>
+              <li><span class="file">migrations.dart</span></li>
+            </ul>
+          </li>
+
+          <li><span class="folder">modules/</span>
+            <ul>
+              <li><span class="folder">login/</span></li>
+              <li><span class="folder">dashboard/</span></li>
+              <li><span class="folder">agenda/</span></li>
+              <li><span class="folder">clientes/</span></li>
+              <li><span class="folder">prontuario/</span></li>
+              <li><span class="folder">estoque/</span></li>
+              <li><span class="folder">financeiro/</span></li>
+              <li><span class="folder">protocolos/</span></li>
+              <li><span class="folder">relatorios/</span></li>
+              <li><span class="folder">configuracoes/</span></li>
+            </ul>
+          </li>
+
+          <li><span class="folder">widgets/</span>
+            <ul>
+              <li><span class="file">app_button.dart</span></li>
+              <li><span class="file">app_textfield.dart</span></li>
+              <li><span class="file">app_card.dart</span></li>
+              <li><span class="file">loading.dart</span></li>
+              <li><span class="file">dialogs.dart</span></li>
+            </ul>
+          </li>
+
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+</body>
+</html>
